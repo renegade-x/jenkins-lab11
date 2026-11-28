@@ -91,4 +91,4 @@ pipeline {
             echo "Build ${BUILD_NUMBER} failed. Nothing new was deployed"
         }
     }
-
+}
